@@ -1,0 +1,101 @@
+Person_ID,Skill,Experience_Years,Education_Level,Reason_Homeless,Willing_To_Work,Needs_Housing,Needs_Grooming,Needs_Training,Needs_Clothes,Has_DBS_Check,Willing_To_Undertake_DBS,Preferred_Job_Category
+1,Driving,4,College,Mental Health Issues,Yes,No,No,Yes,Yes,Yes,Yes,Logistics
+2,Gardening,8,Primary,Job Loss,Yes,Yes,No,No,No,No,Yes,Construction
+3,Painting,1,None,Domestic Violence,Yes,No,Yes,Yes,No,No,No,Construction
+4,Driving,3,College,Family Breakdown,Yes,Yes,No,Yes,No,Yes,Yes,Cleaning Services
+5,Driving,9,Secondary,Addiction Recovery,Yes,No,Yes,No,No,Yes,No,Cleaning Services
+6,Carpentry,2,University,Addiction Recovery,Yes,Yes,Yes,No,Yes,Yes,No,Cleaning Services
+7,Painting,6,University,Family Breakdown,Yes,No,Yes,No,Yes,Yes,Yes,Landscaping
+8,Gardening,7,None,Domestic Violence,Yes,No,No,No,No,Yes,Yes,Landscaping
+9,Painting,5,College,Addiction Recovery,Yes,Yes,Yes,Yes,No,Yes,Yes,Woodwork
+10,Cooking,9,College,Eviction,Yes,No,No,Yes,No,Yes,No,Construction
+11,Driving,10,Secondary,Mental Health Issues,Yes,Yes,No,Yes,No,No,No,Woodwork
+12,Driving,4,High School,Domestic Violence,Yes,Yes,No,No,No,Yes,Yes,Logistics
+13,Driving,3,Secondary,Job Loss,Yes,No,Yes,No,Yes,No,Yes,Landscaping
+14,Driving,4,High School,Eviction,Yes,Yes,Yes,No,No,Yes,No,Catering
+15,Painting,9,None,Family Breakdown,Yes,Yes,No,No,No,Yes,Yes,Catering
+16,Cleaning,2,Secondary,Domestic Violence,Yes,No,No,Yes,No,Yes,Yes,Catering
+17,Cooking,7,Primary,Addiction Recovery,Yes,No,No,No,Yes,Yes,Yes,Landscaping
+18,Carpentry,2,University,Addiction Recovery,Yes,Yes,Yes,No,Yes,No,Yes,Catering
+19,Painting,3,High School,Family Breakdown,Yes,No,No,No,No,Yes,Yes,Facilities
+20,Painting,0,None,Eviction,Yes,Yes,Yes,Yes,Yes,Yes,No,Transport
+21,Driving,5,None,Job Loss,Yes,Yes,Yes,Yes,No,Yes,Yes,Logistics
+22,Cleaning,10,High School,Addiction Recovery,Yes,No,No,Yes,No,Yes,No,Woodwork
+23,Gardening,7,Secondary,Eviction,Yes,Yes,No,No,Yes,Yes,Yes,Construction
+24,Cleaning,8,University,Addiction Recovery,Yes,Yes,Yes,No,Yes,Yes,No,Transport
+25,Cooking,8,Primary,Domestic Violence,Yes,Yes,No,Yes,No,No,Yes,Cleaning Services
+26,Carpentry,9,None,Mental Health Issues,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Logistics
+27,Cooking,3,University,Family Breakdown,Yes,No,No,Yes,Yes,Yes,Yes,Logistics
+28,Driving,8,University,Addiction Recovery,Yes,No,No,Yes,No,No,No,Cleaning Services
+29,Cooking,0,College,Job Loss,Yes,No,No,Yes,No,No,No,Transport
+30,Painting,5,College,Addiction Recovery,Yes,No,Yes,No,No,No,Yes,Facilities
+31,Driving,2,College,Eviction,Yes,Yes,Yes,Yes,No,Yes,No,Transport
+32,Cooking,2,Primary,Addiction Recovery,Yes,No,No,Yes,Yes,No,Yes,Cleaning Services
+33,Driving,8,University,Mental Health Issues,Yes,Yes,No,Yes,No,Yes,Yes,Logistics
+34,Cleaning,0,Primary,Mental Health Issues,Yes,Yes,Yes,No,Yes,No,Yes,Landscaping
+35,Driving,5,University,Addiction Recovery,Yes,Yes,Yes,No,Yes,Yes,No,Facilities
+36,Driving,8,Primary,Job Loss,Yes,Yes,Yes,No,Yes,No,Yes,Cleaning Services
+37,Driving,3,University,Job Loss,Yes,No,No,Yes,Yes,Yes,No,Cleaning Services
+38,Cleaning,3,College,Eviction,Yes,Yes,Yes,Yes,No,No,Yes,Woodwork
+39,Cleaning,3,Primary,Job Loss,Yes,Yes,Yes,No,Yes,Yes,Yes,Facilities
+40,Cooking,8,Primary,Mental Health Issues,Yes,Yes,Yes,No,Yes,No,No,Woodwork
+41,Painting,4,High School,Addiction Recovery,Yes,Yes,No,No,Yes,Yes,No,Transport
+42,Gardening,0,College,Family Breakdown,Yes,Yes,Yes,Yes,No,No,No,Construction
+43,Gardening,7,College,Eviction,Yes,No,No,No,No,No,No,Logistics
+44,Cooking,10,Secondary,Mental Health Issues,Yes,Yes,Yes,Yes,No,Yes,No,Facilities
+45,Cooking,0,High School,Domestic Violence,Yes,No,No,Yes,No,No,No,Construction
+46,Cooking,1,None,Domestic Violence,Yes,No,Yes,No,No,Yes,Yes,Facilities
+47,Gardening,2,College,Domestic Violence,Yes,No,No,No,Yes,Yes,No,Logistics
+48,Cooking,10,None,Mental Health Issues,Yes,No,No,Yes,No,No,No,Transport
+49,Gardening,6,University,Eviction,Yes,No,Yes,No,No,Yes,No,Transport
+50,Cooking,4,Secondary,Mental Health Issues,Yes,No,Yes,No,No,Yes,Yes,Construction
+51,Gardening,10,None,Addiction Recovery,Yes,No,No,Yes,No,No,No,Woodwork
+52,Carpentry,10,High School,Family Breakdown,Yes,No,Yes,Yes,Yes,No,Yes,Catering
+53,Cleaning,4,Secondary,Addiction Recovery,Yes,Yes,No,No,No,No,No,Cleaning Services
+54,Painting,4,University,Eviction,Yes,No,Yes,Yes,Yes,No,No,Transport
+55,Driving,9,Secondary,Addiction Recovery,Yes,Yes,No,No,No,Yes,Yes,Logistics
+56,Cleaning,7,University,Family Breakdown,Yes,Yes,No,Yes,Yes,No,Yes,Facilities
+57,Cleaning,2,Primary,Job Loss,Yes,Yes,Yes,Yes,No,Yes,Yes,Woodwork
+58,Driving,1,None,Family Breakdown,Yes,Yes,Yes,Yes,No,Yes,Yes,Catering
+59,Cooking,4,Secondary,Mental Health Issues,Yes,No,No,Yes,No,Yes,Yes,Logistics
+60,Cooking,8,Secondary,Eviction,Yes,No,No,No,No,No,No,Transport
+61,Carpentry,9,Primary,Mental Health Issues,Yes,No,Yes,Yes,Yes,Yes,No,Transport
+62,Painting,4,High School,Mental Health Issues,Yes,Yes,Yes,Yes,Yes,No,No,Facilities
+63,Carpentry,4,None,Job Loss,Yes,No,Yes,Yes,No,Yes,No,Woodwork
+64,Cleaning,1,University,Family Breakdown,Yes,Yes,No,No,Yes,No,Yes,Cleaning Services
+65,Painting,5,Primary,Family Breakdown,Yes,Yes,Yes,No,Yes,Yes,Yes,Woodwork
+66,Painting,7,University,Eviction,Yes,No,Yes,Yes,Yes,No,No,Transport
+67,Gardening,8,Primary,Domestic Violence,Yes,Yes,No,No,No,No,No,Facilities
+68,Carpentry,0,None,Domestic Violence,Yes,Yes,Yes,Yes,Yes,No,Yes,Transport
+69,Painting,1,University,Mental Health Issues,Yes,No,Yes,No,No,Yes,Yes,Facilities
+70,Gardening,10,University,Mental Health Issues,Yes,Yes,Yes,No,No,Yes,No,Cleaning Services
+71,Carpentry,10,University,Eviction,Yes,Yes,Yes,No,No,Yes,Yes,Landscaping
+72,Painting,2,High School,Domestic Violence,Yes,No,Yes,Yes,Yes,No,No,Woodwork
+73,Driving,1,None,Mental Health Issues,Yes,Yes,Yes,No,Yes,No,No,Facilities
+74,Cooking,8,Secondary,Addiction Recovery,Yes,Yes,Yes,No,No,No,Yes,Facilities
+75,Gardening,5,High School,Addiction Recovery,Yes,Yes,Yes,Yes,No,No,Yes,Construction
+76,Gardening,0,None,Domestic Violence,Yes,No,Yes,No,No,Yes,Yes,Landscaping
+77,Driving,5,Primary,Domestic Violence,Yes,Yes,No,No,No,Yes,No,Catering
+78,Carpentry,8,Secondary,Addiction Recovery,Yes,No,Yes,Yes,No,Yes,No,Logistics
+79,Cooking,4,None,Family Breakdown,Yes,Yes,Yes,Yes,No,Yes,Yes,Construction
+80,Gardening,9,High School,Domestic Violence,Yes,Yes,No,No,Yes,Yes,No,Woodwork
+81,Cleaning,4,None,Addiction Recovery,Yes,Yes,No,Yes,Yes,No,No,Logistics
+82,Driving,7,Primary,Job Loss,Yes,No,Yes,Yes,Yes,No,No,Transport
+83,Cleaning,4,University,Domestic Violence,Yes,Yes,No,Yes,Yes,No,Yes,Logistics
+84,Gardening,7,University,Addiction Recovery,Yes,No,No,Yes,No,No,Yes,Construction
+85,Driving,7,University,Addiction Recovery,Yes,No,No,No,Yes,Yes,No,Logistics
+86,Painting,2,Secondary,Mental Health Issues,Yes,No,No,Yes,No,No,Yes,Woodwork
+87,Gardening,3,University,Job Loss,Yes,No,Yes,No,Yes,No,No,Facilities
+88,Painting,6,Secondary,Eviction,Yes,Yes,No,No,Yes,Yes,No,Transport
+89,Cleaning,7,University,Family Breakdown,Yes,No,No,Yes,No,No,No,Construction
+90,Cleaning,3,None,Addiction Recovery,Yes,No,Yes,No,No,Yes,No,Construction
+91,Painting,4,High School,Family Breakdown,Yes,No,Yes,Yes,No,Yes,Yes,Catering
+92,Cooking,1,Primary,Family Breakdown,Yes,Yes,No,Yes,Yes,Yes,No,Transport
+93,Driving,5,College,Family Breakdown,Yes,Yes,No,Yes,Yes,No,Yes,Transport
+94,Cleaning,10,High School,Family Breakdown,Yes,Yes,Yes,No,No,No,Yes,Cleaning Services
+95,Carpentry,7,Primary,Eviction,Yes,No,Yes,Yes,Yes,Yes,No,Landscaping
+96,Driving,1,Primary,Eviction,Yes,Yes,No,Yes,No,Yes,Yes,Construction
+97,Cooking,2,None,Family Breakdown,Yes,Yes,Yes,No,Yes,No,No,Transport
+98,Gardening,5,None,Family Breakdown,Yes,No,Yes,Yes,No,No,No,Logistics
+99,Cooking,6,High School,Job Loss,Yes,Yes,No,No,No,Yes,Yes,Cleaning Services
+100,Gardening,9,None,Family Breakdown,Yes,No,No,No,No,Yes,No,Construction

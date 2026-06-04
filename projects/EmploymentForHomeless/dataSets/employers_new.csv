@@ -1,0 +1,101 @@
+Employer_ID,Employer_Type,Industry,Location,Salary_Range,Employer_Willing_To_Hire,Employment_Contract,Payment_Frequency,Training_Provided,Provides_Mentorship,Requires_DBS_Check,Job_Category,Skills_Required
+1,Small Business,Cleaning Services,Manchester,"£20,000-£24,000",Yes,Part-Time,Weekly,Yes,No,No,Cleaning,Cleaning
+2,Charity,Social Care,Birmingham,"£18,000-£22,000",Yes,Full-Time,Monthly,Yes,Yes,Yes,Support Worker,Communication
+3,Private Company,Construction,London,"£26,000-£32,000",Yes,Full-Time,Monthly,No,No,No,Construction,Carpentry
+4,Small Business,Catering,Leeds,"£19,000-£23,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+5,Private Company,Logistics,Liverpool,"£23,000-£28,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+6,Charity,Facilities,Sheffield,"£21,000-£25,000",Yes,Full-Time,Monthly,Yes,Yes,No,Facilities,Maintenance
+7,Small Business,Landscaping,Bristol,"£20,000-£24,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+8,Private Company,Manufacturing,Glasgow,"£24,000-£29,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Machine Operation
+9,Charity,Hospitality,Cardiff,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Hospitality,Customer Service
+10,Private Company,IT,London,"£30,000-£38,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+11,Small Business,Woodwork,Nottingham,"£22,000-£26,000",Yes,Full-Time,Weekly,No,No,No,Woodwork,Carpentry
+12,Charity,Recycling,Leicester,"£19,000-£23,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+13,Private Company,Transport,Newcastle,"£25,000-£30,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+14,Small Business,Catering,Oxford,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+15,Private Company,Construction,London,"£27,000-£33,000",Yes,Full-Time,Monthly,No,No,Yes,Construction,Bricklaying
+16,Charity,Education,Birmingham,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+17,Private Company,Logistics,Leeds,"£23,000-£28,000",Yes,Full-Time,Monthly,No,No,No,Logistics,Driving
+18,Small Business,Landscaping,Sheffield,"£19,000-£23,000",Yes,Part-Time,Weekly,Yes,No,No,Landscaping,Gardening
+19,Private Company,Facilities,Manchester,"£22,000-£27,000",Yes,Full-Time,Monthly,No,No,Yes,Facilities,Maintenance
+20,Charity,Social Care,Liverpool,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Empathy
+21,Private Company,Manufacturing,Bristol,"£24,000-£29,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Assembly
+22,Small Business,Cleaning Services,Glasgow,"£19,000-£22,000",Yes,Part-Time,Weekly,No,No,No,Cleaning,Cleaning
+23,Private Company,Hospitality,Cardiff,"£20,000-£25,000",Yes,Full-Time,Monthly,Yes,No,No,Hospitality,Customer Service
+24,Charity,Recycling,Nottingham,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+25,Private Company,IT,London,"£32,000-£40,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+26,Small Business,Construction,Manchester,"£22,000-£27,000",Yes,Part-Time,Weekly,Yes,No,No,Construction,Painting
+27,Private Company,Hospitality,London,"£21,000-£26,000",Yes,Full-Time,Monthly,No,No,Yes,Hospitality,Customer Service
+28,Charity,Social Care,Birmingham,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Communication
+29,Private Company,Manufacturing,Leeds,"£24,000-£30,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Machine Operation
+30,Small Business,Landscaping,Sheffield,"£19,000-£23,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+31,Private Company,IT,London,"£32,000-£40,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+32,Charity,Recycling,Glasgow,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+33,Private Company,Transport,Liverpool,"£25,000-£31,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+34,Small Business,Cleaning Services,Cardiff,"£19,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Cleaning,Cleaning
+35,Private Company,Construction,Nottingham,"£27,000-£33,000",Yes,Full-Time,Monthly,No,No,Yes,Construction,Bricklaying
+36,Charity,Education,Leicester,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+37,Private Company,Logistics,Bristol,"£23,000-£28,000",Yes,Full-Time,Monthly,No,No,No,Logistics,Driving
+38,Small Business,Catering,Manchester,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+39,Private Company,Facilities,London,"£22,000-£27,000",Yes,Full-Time,Monthly,No,No,Yes,Facilities,Maintenance
+40,Charity,Social Care,Sheffield,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Empathy
+41,Private Company,Manufacturing,Glasgow,"£24,000-£29,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Assembly
+42,Small Business,Landscaping,Cardiff,"£19,000-£23,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+43,Private Company,Hospitality,Leeds,"£20,000-£25,000",Yes,Full-Time,Monthly,Yes,No,No,Hospitality,Customer Service
+44,Charity,Recycling,Nottingham,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+45,Private Company,IT,London,"£30,000-£38,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+46,Small Business,Cleaning Services,Birmingham,"£19,000-£22,000",Yes,Part-Time,Weekly,No,No,No,Cleaning,Cleaning
+47,Private Company,Transport,Manchester,"£25,000-£30,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+48,Charity,Education,Liverpool,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+49,Private Company,Construction,Sheffield,"£26,000-£32,000",Yes,Full-Time,Monthly,No,No,No,Construction,Carpentry
+50,Small Business,Catering,Glasgow,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+51,Private Company,Manufacturing,Manchester,"£24,000-£29,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Assembly
+52,Small Business,Landscaping,London,"£19,000-£23,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+53,Charity,Social Care,Birmingham,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Empathy
+54,Private Company,Construction,Leeds,"£27,000-£33,000",Yes,Full-Time,Monthly,No,No,Yes,Construction,Bricklaying
+55,Small Business,Cleaning Services,Sheffield,"£19,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Cleaning,Cleaning
+56,Private Company,Transport,Liverpool,"£25,000-£31,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+57,Charity,Education,Glasgow,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+58,Private Company,IT,London,"£32,000-£40,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+59,Small Business,Catering,Cardiff,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+60,Private Company,Facilities,Nottingham,"£22,000-£27,000",Yes,Full-Time,Monthly,No,No,Yes,Facilities,Maintenance
+61,Charity,Recycling,Leicester,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+62,Private Company,Hospitality,Bristol,"£20,000-£25,000",Yes,Full-Time,Monthly,Yes,No,No,Hospitality,Customer Service
+63,Small Business,Woodwork,Manchester,"£22,000-£26,000",Yes,Full-Time,Weekly,No,No,No,Woodwork,Carpentry
+64,Private Company,Manufacturing,London,"£24,000-£30,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Machine Operation
+65,Charity,Social Care,Sheffield,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Communication
+66,Private Company,Construction,Glasgow,"£26,000-£32,000",Yes,Full-Time,Monthly,No,No,No,Construction,Carpentry
+67,Small Business,Landscaping,Liverpool,"£19,000-£23,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+68,Private Company,Transport,Cardiff,"£25,000-£30,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+69,Charity,Education,Leeds,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+70,Private Company,IT,London,"£30,000-£38,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+71,Small Business,Cleaning Services,Nottingham,"£19,000-£22,000",Yes,Part-Time,Weekly,No,No,No,Cleaning,Cleaning
+72,Private Company,Facilities,Birmingham,"£22,000-£27,000",Yes,Full-Time,Monthly,No,No,Yes,Facilities,Maintenance
+73,Charity,Recycling,Manchester,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+74,Private Company,Hospitality,Sheffield,"£20,000-£25,000",Yes,Full-Time,Monthly,Yes,No,No,Hospitality,Customer Service
+75,Small Business,Catering,Glasgow,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+76,Private Company,Manufacturing,London,"£24,000-£30,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Machine Operation
+77,Small Business,Landscaping,Manchester,"£19,000-£23,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+78,Charity,Social Care,Leeds,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Empathy
+79,Private Company,Construction,Sheffield,"£27,000-£33,000",Yes,Full-Time,Monthly,No,No,Yes,Construction,Bricklaying
+80,Small Business,Cleaning Services,Liverpool,"£19,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Cleaning,Cleaning
+81,Private Company,Transport,Glasgow,"£25,000-£31,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+82,Charity,Education,Cardiff,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+83,Private Company,IT,London,"£32,000-£40,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+84,Small Business,Catering,Nottingham,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
+85,Private Company,Facilities,Birmingham,"£22,000-£27,000",Yes,Full-Time,Monthly,No,No,Yes,Facilities,Maintenance
+86,Charity,Recycling,Manchester,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+87,Private Company,Hospitality,London,"£20,000-£25,000",Yes,Full-Time,Monthly,Yes,No,No,Hospitality,Customer Service
+88,Small Business,Woodwork,Sheffield,"£22,000-£26,000",Yes,Full-Time,Weekly,No,No,No,Woodwork,Carpentry
+89,Private Company,Manufacturing,Leeds,"£24,000-£29,000",Yes,Full-Time,Monthly,Yes,No,No,Production,Assembly
+90,Charity,Social Care,Glasgow,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,Yes,Yes,Support Worker,Communication
+91,Private Company,Construction,Cardiff,"£26,000-£32,000",Yes,Full-Time,Monthly,No,No,No,Construction,Carpentry
+92,Small Business,Landscaping,Liverpool,"£19,000-£23,000",Yes,Part-Time,Weekly,No,No,No,Landscaping,Gardening
+93,Private Company,Transport,Manchester,"£25,000-£30,000",Yes,Full-Time,Monthly,No,No,Yes,Transport,Driving
+94,Charity,Education,London,"£20,000-£24,000",Yes,Part-Time,Monthly,Yes,Yes,Yes,Classroom Assistant,Communication
+95,Private Company,IT,Leeds,"£30,000-£38,000",No,Full-Time,Monthly,Yes,No,Yes,IT,Technical Support
+96,Small Business,Cleaning Services,Sheffield,"£19,000-£22,000",Yes,Part-Time,Weekly,No,No,No,Cleaning,Cleaning
+97,Private Company,Facilities,Nottingham,"£22,000-£27,000",Yes,Full-Time,Monthly,No,No,Yes,Facilities,Maintenance
+98,Charity,Recycling,Birmingham,"£18,000-£21,000",Yes,Part-Time,Weekly,Yes,Yes,No,Recycling,Sorting
+99,Private Company,Hospitality,Glasgow,"£20,000-£25,000",Yes,Full-Time,Monthly,Yes,No,No,Hospitality,Customer Service
+100,Small Business,Catering,Cardiff,"£18,000-£22,000",Yes,Part-Time,Weekly,Yes,No,No,Catering,Cooking
