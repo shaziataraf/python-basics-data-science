@@ -1,2 +1,9 @@
-# Environments
+# Python
+__pycache__/
+
+# Environment
 venv/
+**/venv/
+**/.venv/
+**/venv*/
+**/.venv*/
